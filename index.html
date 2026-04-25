@@ -282,7 +282,7 @@
       margin-top: 4px;
       overflow: hidden;
       position: relative;
-      height: 44px;
+      height: 72px;
     }
 
     .ticker-label {
@@ -312,7 +312,12 @@
       letter-spacing: 1.5px;
       text-transform: uppercase;
       text-shadow: 0 0 8px rgba(0, 229, 229, 0.4);
-      white-space: nowrap;
+      white-space: normal;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      line-height: 1.4;
       opacity: 0;
       transform: translateY(100%);
       transition: opacity 0.5s ease, transform 0.5s ease;
@@ -347,6 +352,9 @@
       <div class="ticker-content" id="ticker-content"></div>
     </div>
   </div>
+
+  <!-- Vercel Analytics -->
+  <script defer src="/_vercel/insights/script.js"></script>
 
   <script>
     var SEGS = {
